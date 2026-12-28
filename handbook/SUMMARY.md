@@ -17,6 +17,7 @@
   * [Skeleton — Fixing Common Issues](visuals/skeleton.md)
   * [HP / Health Display](visuals/hp-display.md)
   * [Overlay Issues](visuals/overlay.md)
+* [Stay Undetected](stay-undetected.md)
 * [Troubleshooting](troubleshooting/README.md)
   * [Software Problems](troubleshooting/software.md)
   * [Login & License Problems](troubleshooting/login-license.md)

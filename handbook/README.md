@@ -16,6 +16,10 @@ Welcome to the **Emulation** customer documentation. Everything you need to inst
 - [Overlay Problems](visuals/overlay.md) — Overlay not visible, wrong monitor, flickering.
 - [Software Problems](troubleshooting/software.md) — Not opening, freezing, missing files.
 
+## Stay safe
+
+- [Stay Undetected](stay-undetected.md) — Ground rules to stay low profile and reduce reports.
+
 ## Need help?
 
 Check [Game Updates & Compatibility](support/game-updates.md) first, then open a ticket following [Contacting Support](support/submitting-a-ticket.md).
